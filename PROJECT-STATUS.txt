@@ -1,0 +1,16 @@
+SOCIALSPHERE — DELIVERY STATUS
+
+Included in this archive:
+- React frontend source and custom responsive CSS
+- Express backend source
+- MongoDB User and Post models only
+- Signup/login, JWT auth, feed pagination, create post, like/unlike, comments, own-post delete
+- Cloudinary unsigned image-upload integration
+- Vercel/Render deployment configuration and README
+
+Checks performed in the build environment:
+- All backend JavaScript files passed `node --check`.
+- Frontend production build could not be run here because npm dependency installation timed out in this environment. Run `npm install` then `npm run build` in frontend on your laptop.
+- MongoDB/Cloudinary integration and live deployment require your own account credentials and have not been claimed as tested.
+
+Do not upload .env files or secrets to GitHub.
